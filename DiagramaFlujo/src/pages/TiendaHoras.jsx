@@ -4,7 +4,7 @@ import { f2 } from "../lib/random.js";
 
 function simularDia(nmh, pvu, cua, cf) {
   let ch = 0;
-  let tartcc = 0; // artículos del día
+  let tartcc = 0;
   let cli_tot = 0;
   const horas = [];
 
@@ -45,7 +45,7 @@ export default function TiendaHoras() {
   const [nmh, setNmh] = useState(10);
   const [pvu, setPvu] = useState(75);
   const [cua, setCua] = useState(50);
-  const [cf,  setCf ] = useState(300);
+  const [cf, setCf] = useState(300);
   const [ndias, setNdias] = useState(1);
 
   const [dias, setDias] = useState([]);
@@ -80,12 +80,13 @@ export default function TiendaHoras() {
       <h1 className="page-title">Tienda</h1>
 
       <div className="form-grid">
-        <FormRow label="Horas abiertas por día " value={nmh} onChange={setNmh} />
-        <FormRow label="Precio venta unidad (Bs)" value={pvu} onChange={setPvu} />
-        <FormRow label="Costo unitario adquisición (Bs)" value={cua} onChange={setCua} />
-        <FormRow label="Costos fijos/día (Bs)" value={cf} onChange={setCf} />
-        <FormRow label="¿Cuántos días simular?" value={ndias} onChange={setNdias} />
+        <FormRow label="Horas abiertas por día " value={nmh} onChange={setNmh} integer min={1} />
+        <FormRow label="Precio venta unidad" value={pvu} onChange={setPvu} min={0} />
+        <FormRow label="Costo unitario adquisición" value={cua} onChange={setCua} min={0} />
+        <FormRow label="Costos fijos/día" value={cf} onChange={setCf} min={0} />
+        <FormRow label="¿Cuántos días simular?" value={ndias} onChange={setNdias} integer min={1} />
       </div>
+
 
       <div className="actions">
         <button className="btn" onClick={simular}>Simular</button>

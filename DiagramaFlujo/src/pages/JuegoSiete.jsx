@@ -49,8 +49,9 @@ export default function JuegoSiete() {
       <h1 className="page-title">Juego de Dados</h1>
 
       <div className="form-grid">
-        <FormRow label="¿Cuántos juegos simular?" value={nmj} onChange={setNmj} />
+        <FormRow label="¿Cuántos juegos simular? " value={nmj} onChange={setNmj} integer min={1} />
       </div>
+
 
       <div className="actions">
         <button className="btn" onClick={simular}>Simular</button>

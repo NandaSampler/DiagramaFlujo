@@ -110,15 +110,16 @@ export default function InventarioAzucar() {
     <section>
       <h1 className="page-title">Inventario de Azúcar</h1>
       <div className="form-grid">
-        <FormRow label="Días" value={nmd} onChange={setNmd} />
-        <FormRow label="Demanda media (Kg/día, λ)" value={lam} onChange={setLam} />
-        <FormRow label="Capacidad (Kg)" value={cap} onChange={setCap} />
-        <FormRow label="Tiempo revisión (días)" value={tre} onChange={setTre} />
-        <FormRow label="Costo reorden (Bs)" value={cor} onChange={setCor} />
-        <FormRow label="Costo inventario (Bs/Kg·día)" value={cui} onChange={setCui} />
-        <FormRow label="Costo azúcar (Bs/Kg)" value={cua} onChange={setCua} />
-        <FormRow label="Precio venta (Bs/Kg)" value={puv} onChange={setPuv} />
+        <FormRow label="Días " value={nmd} onChange={setNmd} integer min={1} />
+        <FormRow label="Demanda media" value={lam} onChange={setLam} min={0.0001} help="> 0" />
+        <FormRow label="Capacidad (kg)" value={cap} onChange={setCap} integer min={1} />
+        <FormRow label="Tiempo revisión en días" value={tre} onChange={setTre} integer min={1} />
+        <FormRow label="Costo reorden" value={cor} onChange={setCor} min={0} />
+        <FormRow label="Costo inventario" value={cui} onChange={setCui} min={0} />
+        <FormRow label="Costo azúcar (Bs/Kg)" value={cua} onChange={setCua} min={0} />
+        <FormRow label="Precio venta (Bs/Kg)" value={puv} onChange={setPuv} min={0} />
       </div>
+
 
       <div className="actions">
         <button className="btn" onClick={simular}>Simular</button>

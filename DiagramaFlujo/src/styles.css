@@ -159,5 +159,15 @@ body{
 
 /* (Recordatorio del ajuste anterior) bullets más a la derecha en resúmenes */
 .summary ul{ margin:0; padding-left: 32px; }
+/* helper y error de inputs */
+.help{
+  color: var(--muted);
+  margin-top: 2px;
+}
+.error{
+  color: #ffb4b4;
+  margin-top: 2px;
+}
+
 
 

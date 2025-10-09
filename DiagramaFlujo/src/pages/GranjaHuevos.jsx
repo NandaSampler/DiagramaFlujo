@@ -56,11 +56,12 @@ export default function GranjaHuevos() {
       <h1 className="page-title">Granja de Huevos y Pollos</h1>
 
       <div className="form-grid">
-        <FormRow label="Días" value={nmd} onChange={setNmd} />
-        <FormRow label="Precio por huevo (Bs)" value={pvh} onChange={setPvh} />
-        <FormRow label="Precio por pollo (Bs)" value={pvp} onChange={setPvp} />
-        <FormRow label="media huevos/día " value={lam} onChange={setLam} />
+        <FormRow label="Días " value={nmd} onChange={setNmd} integer min={1} />
+        <FormRow label="Precio por huevo " value={pvh} onChange={setPvh} min={0} />
+        <FormRow label="Precio por pollo " value={pvp} onChange={setPvp} min={0} />
+        <FormRow label="media huevos/día " value={lam} onChange={setLam} min={0.0001} help="> 0" />
       </div>
+
 
       <div className="actions">
         <button className="btn" onClick={simular}>Simular</button>
