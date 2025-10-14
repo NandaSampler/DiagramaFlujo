@@ -46,7 +46,7 @@ export default function Home() {
         <Link className="card card-lg" to="/deposito-plazo">
           <div className="card-badge accent" title="Plazo Fijo">💰</div>
           <h3>Depósito a Plazo Fijo</h3>
-          <p>Tasa automática por tramos o tasa manual; capitalización anual.</p>
+          <p>Simule su ganancia neta de un depósito a plazo fijo, según interés personalizado o por tramos</p>
         </Link>
 
       </div>
