@@ -10,7 +10,8 @@ export default function FormRow({
   integer = false,
   required = true,
   step,          // si quieres forzar uno distinto
-  help,          // texto auxiliar opcional
+  help,   
+  disabled = false       // texto auxiliar opcional
 }) {
   const id = useId();
   const [error, setError] = useState("");
@@ -91,7 +92,8 @@ export default function FormRow({
         max={max}
         step={actualStep}
         placeholder={placeholder}
-        inputMode={integer ? "numeric" : "decimal"}
+        inputMode={integer ? "numeric" : "decimal"} 
+        disabled={disabled} 
       />
       {help && <small className="help">{help}</small>}
       {error && <small className="error">{error}</small>}

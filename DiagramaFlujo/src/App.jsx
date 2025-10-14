@@ -6,6 +6,8 @@ import InventarioAzucar from "./pages/InventarioAzucar.jsx";
 import JuegoSiete from "./pages/JuegoSiete.jsx";
 import GranjaHuevos from "./pages/GranjaHuevos.jsx";
 import TiendaHoras from "./pages/TiendaHoras.jsx";
+import DepositoPlazo from "./pages/DepositoPlazo.jsx";
+
 
 export default function App() {
   return (
@@ -18,6 +20,7 @@ export default function App() {
           <Route path="/juego-siete" element={<JuegoSiete />} />
           <Route path="/granja-huevos" element={<GranjaHuevos />} />
           <Route path="/tienda-horas" element={<TiendaHoras />} />
+          <Route path="/deposito-plazo" element={<DepositoPlazo />} /> 
           <Route path="*" element={<Navigate to="/" />} />
         </Routes>
       </main>

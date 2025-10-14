@@ -42,6 +42,13 @@ export default function Home() {
           <h3>Tienda</h3>
           <p>Simule clientes por hora y compra por cliente. Además de si el negocio es rentable teniendo en cuenta costos e ingresos.</p>
         </Link>
+
+        <Link className="card card-lg" to="/deposito-plazo">
+          <div className="card-badge accent" title="Plazo Fijo">💰</div>
+          <h3>Depósito a Plazo Fijo</h3>
+          <p>Tasa automática por tramos o tasa manual; capitalización anual.</p>
+        </Link>
+
       </div>
     </section>
   );

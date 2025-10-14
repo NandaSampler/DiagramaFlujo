@@ -168,6 +168,36 @@ body{
   color: #ffb4b4;
   margin-top: 2px;
 }
+/* Toggle simple para modo (auto/manual) */
+.mode-row{
+  display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px;
+}
+.mode-pill{
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 12px; border-radius: 999px;
+  border: 1px solid var(--border); background: #0f1620; cursor: pointer;
+  user-select: none;
+}
+.mode-pill input{ accent-color: var(--accent); }
+.mode-pill.active{
+  background: var(--blue2);
+  border-color: #3b4e78;
+}
+
+/* Apariencia del input deshabilitado */
+.form-row input:disabled{
+  opacity: .7;
+  cursor: not-allowed;
+  background: #0c121b;
+  color: #9fb2c7;
+  border-color: #273243;
+}
+
+/* Caja de tramos */
+.tiers ul{ margin: 0; padding-left: 22px; }
+.tiers li{ margin: 4px 0; }
+
+
 
 
 

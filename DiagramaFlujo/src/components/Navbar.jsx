@@ -10,6 +10,7 @@ export default function Navbar() {
         <NavLink to="/juego-siete" className="nav-item">Juego del 7</NavLink>
         <NavLink to="/granja-huevos" className="nav-item">Granja</NavLink>
         <NavLink to="/tienda-horas" className="nav-item">Tienda por Horas</NavLink>
+        <NavLink to="/deposito-plazo" className="nav-item">Plazo Fijo</NavLink>
       </nav>
     </header>
   );
